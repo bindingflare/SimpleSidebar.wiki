@@ -1,0 +1,3 @@
+# Simple Sidebar Wiki
+
+Hold on tight! This page will become important very soon...

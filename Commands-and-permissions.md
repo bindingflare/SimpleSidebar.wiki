@@ -1,21 +1,32 @@
 # Commands
 
 ## /sidebar
-Permission: simplesidebar.use
-
+### Aliases
+- sb
+### Commands
+#### Permission: simplesidebar.see
 1. Getting your current sidebar info\
 `/sidebar`
 
+#### Permission simplesidebar.use
 2. Setting your current sidebar to another sidebar\
-`/sidebar 1`\
-`/sidebar main`
+`/asb 1`\
+`/asb main`
 
 ## /sidebaradmin
-Permission: simplesidebar.admin
-
+### Aliases
+- asidebar
+- asb
+### Commands
+#### Permission: simplesidebaradmin.check
 1. Getting a player's current sidebar info\
-`/sidebar player`
+`/asb player`
 
+#### Permission: simplesidebaradmin.set
 2. Setting a player's current sidebar\
-`/sidebar player 1`\
-`/sidebar player main`
+`/asb player 1`\
+`/asb player main`
+
+#### Permission: simplesidebaradmin.reload
+3. Reloading the config\
+`/asb reload`

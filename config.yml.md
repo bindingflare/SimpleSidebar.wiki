@@ -1,4 +1,8 @@
 # config.yml
+1. Settings
+2. Recommended settings
+
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; -:-
 
 ## Settings
 

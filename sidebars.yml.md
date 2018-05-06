@@ -1,6 +1,6 @@
 # sidebars.yml
 
-## Rules of setting a sidebar
+## Sidebar fields
 
 ### Mandatory fields:
 #### `name: "first-sidebar"`
@@ -26,6 +26,7 @@ Other names of the sidebar
 3. No sidebars limit, but too many can cause performance derps
 
 ## Placeholders
+
 #### `%player%`
 - Gets the player name
 
@@ -37,14 +38,14 @@ Other names of the sidebar
 
 #### `%datetime.HH:mm:ss, dd/MM/yyyy%`
 - Uses a format to encode the current time (Required)
-- Read about format codes here:
-1. https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html
+- Read about date and time format codes using the link below
+1. https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html \
 (Difficulty level: Overwhelming for first time readers)
 
 #### `%timezone%`
 - Gets your timezone (e.g +00:00)
 
-### `%region.1%`, `%region.player.1%`
+#### `%region.1%`, `%region.player.1%`
 - Gets a region from the player's region list
 - Number signifies the rank (1st in the list, 2nd in the list, etc)
 
@@ -52,10 +53,11 @@ Other names of the sidebar
 - Gets a statistic monitored by the Spigot server
 - Use mstat for statistics that require a material (A block type)
 - Use estat for statistics that require an entity (A mob type)
-- Read about possible inputs here:
-1 https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Statistic.html
-2. https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
-3. https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+- Read about possible inputs using the links below:
+
+1 https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Statistic.html \
+2. https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html \
+3. https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html \
 (Difficulty level: Moderately easy for first time readers)
 
 #### Tip

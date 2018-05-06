@@ -28,17 +28,18 @@ Other names of the sidebar
 ## Placeholders
 
 #### `%player%`
-- Gets the player name
+Gets the player name
 
-#### `%x%`, %x.player%, %y%, %y.player%, %z%, %z.player%
-- Gets the location of a player
+#### `%x%`, %x.player%, %y%, %y.player%, %z%, %z.player%`
+Gets the location of a player
 
 #### `%balance%`, `%balance.player%`
-- Gets the balance of a player
+Gets the balance of a player
 
 #### `%datetime.HH:mm:ss, dd/MM/yyyy%`
-- Uses a format to encode the current time (Required)
-- Read about date and time format codes using the link below
+Uses a format to encode the current time (Required)
+
+Read about date and time format codes using the link below:\
 1. https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html \
 (Difficulty level: Overwhelming for first time readers)
 
@@ -50,11 +51,12 @@ Other names of the sidebar
 - Number signifies the rank (1st in the list, 2nd in the list, etc)
 
 #### `%stat.LEAVE_GAME%`, `%mstat.MINE_BLOCK.STONE%`, `%estat.MOB_KILLS.CHICKEN%`
-- Gets a statistic monitored by the Spigot server
-- Use mstat for statistics that require a material (A block type)
-- Use estat for statistics that require an entity (A mob type)
-- Read about possible inputs using the links below:
+Gets a statistic monitored by the Spigot server
 
+Use mstat for statistics that require a material (A block type)\
+Use estat for statistics that require an entity (A mob type)\
+
+Read about possible inputs using the links below:\
 1 https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Statistic.html \
 2. https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html \
 3. https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html \
@@ -64,4 +66,4 @@ Other names of the sidebar
 Ctrl + f on your browser can help a lot in finding the EntityType/ Material
 
 #### `%afktime%`, `%afktimeleft%`
-- Gets time past AFK or AFK time left (Inverse from each other)
+Gets time past AFK or AFK time left (Inverse from each other)

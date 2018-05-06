@@ -1,4 +1,8 @@
 # sidebars.yml
+1. Sidebar fields
+2. Placeholders
+
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -:-
 
 ## Sidebar fields
 

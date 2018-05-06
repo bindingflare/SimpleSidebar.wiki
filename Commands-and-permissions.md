@@ -1,4 +1,8 @@
 # Commands
+1. /sidebar
+2. /sidebaradmin
+
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -:-
 
 ## /sidebar
 ### Aliases
